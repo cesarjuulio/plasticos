@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="shortcut icon" href="fav.png" type="image/x-icon">
+    <title>Tipos</title>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a class="navbar-logo" href="index.html">
+            ♻️ Plásticos
+            </a>
+
+            <ul class="navbar-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="tipos.html" class="active">Tipos</a></li>
+            <li><a href="impactos.html">Impactos</a></li>
+            <li><a href="dicas.html">Dicas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section" id="plastics">
+        <div class="section-header">
+            <div class="section-badge">♻️ Classificação Internacional</div>
+            <h2 class="section-title">Os 7 Tipos de Plástico</h2>
+            <p class="section-subtitle">Cada tipo possui características, processos de produção e níveis de reciclabilidade diferentes</p>
+        </div>
+
+        <div class="plastics-grid" id="plasticsGrid"></div>
+    </section>
+
+    <div id="plasticModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header" id="modalHeader">
+                <span class="close">&times;</span>
+                <div style="display: flex; align-items: center; gap: 1.5rem;">
+                    <div id="modalIcon" style="width: 96px; height: 96px; background: rgba(255,255,255,0.2); border-radius: 1rem; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 2.5rem;">
+                    </div>
+                    <div>
+                        <h2 id="modalTitle" style="font-size: 2rem; margin-bottom: 0.5rem;"></h2>
+                        <p id="modalSubtitle" style="opacity: 0.9; font-size: 1.125rem;"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
